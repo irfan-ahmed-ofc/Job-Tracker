@@ -29,7 +29,6 @@ body {
     margin: 0 auto;
 }
 
-/* Header & Stats */
 .main-header {
     margin-bottom: 40px;
 }
@@ -82,7 +81,6 @@ body {
 .stat-info span { font-size: 1.8rem; font-weight: 700; }
 .stat-info p { color: var(--text-muted); font-size: 0.9rem; }
 
-/* Filter Buttons */
 .controls {
     margin-bottom: 30px;
     display: flex;
@@ -108,7 +106,6 @@ body {
     box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
 }
 
-/* Job Cards */
 .job-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
@@ -151,7 +148,6 @@ body {
 .job-meta { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 15px; display: flex; flex-wrap: wrap; gap: 10px; }
 .job-desc { font-size: 0.95rem; color: #475569; line-height: 1.6; margin-bottom: 20px; }
 
-/* Action Buttons */
 .card-actions {
     display: flex;
     gap: 12px;
@@ -175,7 +171,6 @@ body {
 .btn-int:hover { background: #d1fae5; border-color: var(--success); color: var(--success); }
 .btn-rej:hover { background: #fee2e2; border-color: var(--danger); color: var(--danger); }
 
-/* Responsive Adjustments */
 @media (max-width: 768px) {
     .job-grid { grid-template-columns: 1fr; }
     .controls { flex-direction: column; gap: 15px; }
