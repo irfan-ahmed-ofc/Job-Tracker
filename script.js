@@ -10,7 +10,6 @@ const jobs = [
 ];
 
 let tracker = JSON.parse(localStorage.getItem('jobTracker')) || {};
-
 function render() {
     const grid = document.getElementById('job-grid');
     const filter = document.querySelector('.filter-btn.active').dataset.filter;
