@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Job Tracker</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <header class="main-header">
+            <div class="brand">
+                <i class="fas fa-briefcase"></i>
+                <h1>Job Application Tracker</h1>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card total">
+                    <div class="stat-icon"><i class="fas fa-list-ul"></i></div>
+                    <div class="stat-info">
+                        <span id="total-count">0</span>
+                        <p>Total Applied</p>
+                    </div>
+                </div>
+                <div class="stat-card interview">
+                    <div class="stat-icon"><i class="fas fa-calendar-check"></i></div>
+                    <div class="stat-info">
+                        <span id="interview-count">0</span>
+                        <p>Interviewed</p>
+                    </div>
+                </div>
+                <div class="stat-card rejected">
+                    <div class="stat-icon"><i class="fas fa-user-times"></i></div>
+                    <div class="stat-info">
+                        <span id="rejected-count">0</span>
+                        <p>Rejected</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section class="controls">
+            <div class="filter-group">
+                <button class="filter-btn active" data-filter="all">All Jobs</button>
+                <button class="filter-btn" data-filter="interviewed">Interviewed</button>
+                <button class="filter-btn" data-filter="rejected">Rejected</button>
+            </div>
+        </section>
+
+        <main id="job-grid" class="job-grid">
+            </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
